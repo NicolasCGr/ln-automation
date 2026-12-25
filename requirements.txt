@@ -1,0 +1,10 @@
+# Lab PC:  py -3.12 -m pip install -r requirements.txt
+# Mac (simulation only):  python3 -m pip install -r requirements.txt
+numpy
+matplotlib
+pyvisa
+pylablib
+toptica-lasersdk
+gdstk
+# optional: drag & drop of files into q_gui.py
+# tkinterdnd2

@@ -1,0 +1,24 @@
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Mac ---
+.DS_Store
+
+# --- Lab data and per-computer state: stays on the lab PC, not in git ---
+# scans, Q_results / Q_summary, row summaries (a 1 M-sample scan is ~40 MB; GitHub refuses files over 100 MB)
+*.csv
+# logs (ln_gui.log, chip_auto.log grow every day)
+*.log
+# remembered settings (folders, last values) - different on every computer
+*_settings.json
+# chip calibrations (only valid while the motors keep their position)
+chip_profiles/
+scans/
+# output of the diagnose scripts
+*_diagnose_*.txt
+
+# --- Chip layouts: the lab's designs. Delete this line if your PI is fine with them in a private repo ---
+*.gds
